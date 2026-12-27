@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Dependency updates
+  - Upgrade `jenkins-shared-library` to `1.3.0`
   - Upgrade the `debian` image from `734a72b` to `8fc2319`.
 
 ### Fixed
