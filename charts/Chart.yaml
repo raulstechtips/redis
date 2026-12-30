@@ -2,5 +2,5 @@ apiVersion: v2
 name: redis
 description: Non-root Redis with standalone and Sentinel modes
 type: application
-version: 0.2.0-main-f05c5-4
+version: 0.2.0-main-633bc-5
 appVersion: "8.10.3"
